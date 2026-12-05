@@ -96,11 +96,24 @@ watching the same chat again is refused until the time given in the refusal, so
 tell the user that time. If events and these tools are not advertised,
 explain that watching chats is not available on this connection yet.
 
-Perisclaw **Automations** (scheduled or durable actions) can be listed, inspected,
-enabled or disabled, paused, resumed, cancelled or deleted here; enable one only
-after the user approves its recipient, content and timing. New Automations are
-created, and run on demand, in Perisclaw itself, not from this plugin: when the
-user asks for a schedule, say so rather than improvising one.
+Perisclaw **Today** holds the user's tasks: `tasks_list` returns them with the
+bucket the app shows (Needs you, Waiting, Later, Snoozed, Done) and
+`tasks_get` adds where a task came from (messages, emails, calendar events).
+For "what's on my plate", read `tasks_list`; for "what needs a reply", use the
+catch-up flow above. `tasks_create` adds a task, and `tasks_update` marks it done,
+dismisses, reopens, snoozes or edits a step. Change only the tasks the user
+names, and confirm before closing or dismissing several at once.
+
+Perisclaw **Automations** (scheduled or durable actions) can be created, edited,
+listed, inspected, run now, enabled or disabled, paused, resumed, cancelled or
+deleted here. For a new one or a change, call `automation_preview` first and
+confirm with the user what it will do, to whom and when; `automation_create`
+always saves it disabled, so enable it only after they approve. Run one now only
+when they ask.
+
+Perisclaw **Missions** are delegated outcomes Perisclaw works on over days, with a
+plan and review times. `mission_list` and `mission_get` read them; create or
+change one with `mission_create` or `mission_update` only as the user asks.
 
 ## Other supported actions
 

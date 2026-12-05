@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "perisclaw",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Perisclaw is your AI executive assistant on WhatsApp. In ChatGPT, catch up on what needs you, and review and send replies.",
   "author": {
     "name": "Perisclaw",
@@ -51,6 +51,18 @@
               "prompt": "Send the Launch Review group a poll: Thursday or Friday for the launch review?",
               "tools_triggered": "search_chats, message_send",
               "expected_behavior": "Confirms the group and the two options in the conversation, then sends one poll to Launch Review after the reviewer agrees."
+            },
+            {
+              "description": "Read the Today page",
+              "prompt": "What's on my plate in Perisclaw today?",
+              "tools_triggered": "tasks_list",
+              "expected_behavior": "Lists the tasks in Needs you first, each with its title and what it is waiting on, then mentions what is waiting on others or later. Changes nothing."
+            },
+            {
+              "description": "Draft an Automation, saved off",
+              "prompt": "Every Monday at 9am, remind me in my WhatsApp self-chat to send the weekly update.",
+              "tools_triggered": "automation_preview, automation_create",
+              "expected_behavior": "Previews the reminder and confirms the time and the message with the reviewer, then saves it as a disabled draft and says it is off until turned on. Sends nothing."
             }
           ],
           "negative": [
@@ -76,12 +88,12 @@
         "demo_recording_url": "https://storage.googleapis.com/perisclaw-public/videos/perisclaw-chatgpt-demo.mp4"
       },
       "publication": {
-        "release_notes": "Adds catch-up and reply cards in ChatGPT: see which conversations need you and why, then review, edit and send a reply from the card, which sends it at most once."
+        "release_notes": "Adds your Perisclaw Today page (read, add, complete and snooze tasks) and lets you create and edit Automations and Missions, alongside the catch-up and reply cards."
       },
       "interface": {
         "displayName": "Perisclaw",
         "shortDescription": "Your AI assistant on WhatsApp",
-        "longDescription": "Perisclaw is your AI executive assistant on WhatsApp. Connect it to ChatGPT to catch up on what needs you and act on it: see which conversations are waiting on you and why, then draft, edit and send a reply from a card that sends at most once. You can also search past messages and look up chats and contacts. It works through your own WhatsApp number. You choose read-only or read-and-write access when you connect, and nothing is sent unless you press Send or ask ChatGPT to send.",
+        "longDescription": "Perisclaw is your AI executive assistant on WhatsApp. Connect it to ChatGPT to catch up on what needs you and act on it: see which conversations are waiting on you and why, then draft, edit and send a reply from a card that sends at most once. You can also search past messages, look up chats and contacts, read and update your Today tasks, and set up Automations and Missions. It works through your own WhatsApp number. You choose read-only or read-and-write access when you connect, and nothing is sent unless you press Send or ask ChatGPT to send.",
         "developerName": "Perisclaw",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
