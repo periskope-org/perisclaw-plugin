@@ -72,11 +72,11 @@ at a later time is scheduled in Perisclaw itself.
 
 ## Attachments
 
-Use `media_download(message_id, delivery?)` for media on a message. `auto`
-returns files up to 10 MB as image, audio or file content, and files up to 25 MB
-as a private link that expires after ten minutes. Use `delivery: "url"` when the
-host needs a link and `delivery: "inline"` when it needs the bytes. Fetch links
-promptly; never ask for a server file path.
+Use `media_download(message_id, delivery?)` for media on a message. By default
+it returns the file inline as image, audio or file content, up to 10 MB. Use
+`delivery: "url"` only when the host can't read inline files or the file is
+larger: it returns a private link that expires after ten minutes, up to 25 MB.
+Fetch links promptly; never ask for a server file path.
 
 ## Monitoring and schedules
 
