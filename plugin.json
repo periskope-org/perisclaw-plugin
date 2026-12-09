@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "perisclaw",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Perisclaw is your AI executive assistant on WhatsApp. In ChatGPT, catch up on what needs you, and review and send replies.",
   "author": {
     "name": "Perisclaw",
