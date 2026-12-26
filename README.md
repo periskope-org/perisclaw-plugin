@@ -14,7 +14,7 @@ a card before you send it. The card sends each reply at most once.
 
 ## What it runs, sends and fetches
 
-- **No local code.** The plugin contains one skill (`skills/perisclaw-whatsapp`)
+- **No local code.** The plugin contains three skills (`skills/`)
   and a reference to one remote MCP server. It runs no hooks, scripts or
   commands on your machine.
 - **One remote server.** Every tool call goes to `api.perisclaw.com` over HTTPS

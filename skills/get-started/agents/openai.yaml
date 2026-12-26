@@ -1,0 +1,15 @@
+interface:
+  display_name: 'Get started'
+  short_description: 'See who is waiting for you on WhatsApp'
+  icon_small: './assets/icon.png'
+  icon_large: './assets/icon.png'
+  brand_color: '#F8312F'
+  default_prompt: 'Use $get-started to show me who is waiting for my reply on WhatsApp.'
+
+dependencies:
+  tools:
+    - type: 'mcp'
+      value: 'perisclaw'
+      description: "Perisclaw's authenticated WhatsApp MCP server"
+      transport: 'streamable_http'
+      url: 'https://api.perisclaw.com/mcp/plugin'

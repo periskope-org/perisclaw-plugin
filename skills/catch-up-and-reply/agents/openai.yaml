@@ -1,0 +1,15 @@
+interface:
+  display_name: 'Catch up and reply'
+  short_description: 'See who is waiting on WhatsApp, then answer them'
+  icon_small: './assets/icon.png'
+  icon_large: './assets/icon.png'
+  brand_color: '#F8312F'
+  default_prompt: 'Use $catch-up-and-reply to show who is waiting for my reply on WhatsApp.'
+
+dependencies:
+  tools:
+    - type: 'mcp'
+      value: 'perisclaw'
+      description: "Perisclaw's authenticated WhatsApp MCP server"
+      transport: 'streamable_http'
+      url: 'https://api.perisclaw.com/mcp/plugin'

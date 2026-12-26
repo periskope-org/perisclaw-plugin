@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "perisclaw",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Perisclaw is your AI executive assistant on WhatsApp. In ChatGPT, catch up on what needs you, and review and send replies.",
   "author": {
     "name": "Perisclaw",
@@ -18,7 +18,7 @@
   ],
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/perisclaw-whatsapp/SKILL.md",
+      "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
         "test_cases": {
           "positive": [
@@ -88,12 +88,12 @@
         "demo_recording_url": "https://storage.googleapis.com/perisclaw-public/videos/perisclaw-chatgpt-demo.mp4"
       },
       "publication": {
-        "release_notes": "Adds your Perisclaw Today page (read, add, complete and snooze tasks) and lets you create and edit Automations and Missions, alongside the catch-up and reply cards."
+        "release_notes": "A guided first run, and three focused skills: Get started, Catch up and reply, and Plan and automate. The listing now covers Today tasks, Automations and Missions."
       },
       "interface": {
         "displayName": "Perisclaw",
-        "shortDescription": "Your AI assistant on WhatsApp",
-        "longDescription": "Perisclaw is your AI executive assistant on WhatsApp. Connect it to ChatGPT to catch up on what needs you and act on it: see which conversations are waiting on you and why, then draft, edit and send a reply from a card that sends at most once. You can also search past messages, look up chats and contacts, read and update your Today tasks, and set up Automations and Missions. It works through your own WhatsApp number. You choose read-only or read-and-write access when you connect, and nothing is sent unless you press Send or ask ChatGPT to send.",
+        "shortDescription": "Catch up and reply on WhatsApp",
+        "longDescription": "See who is waiting for you on WhatsApp, and answer them without leaving ChatGPT. Perisclaw works through your own WhatsApp number.\n\n• Catch up: the chats that need you, each with a one-line reason.\n• Reply: ChatGPT drafts, you edit and press Send in the card. Each card sends at most once.\n• Find anything: search past messages, chats and contacts.\n• Plan your day: read and update your Today tasks.\n• Automate: set up reminders and Automations, or hand over a longer follow-up as a Mission. New Automations stay off until you turn them on.\n\nYou choose read-only or read-and-write access when you connect. Chats you block from AI access stay private. Nothing is sent unless you press Send, ask ChatGPT to send, or turn on an Automation or Mission that sends.",
         "developerName": "Perisclaw",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
@@ -102,12 +102,12 @@
         "privacyPolicyURL": "https://www.perisclaw.com/legal/privacy-policy",
         "termsOfServiceURL": "https://www.perisclaw.com/legal/terms-of-service",
         "defaultPrompt": [
-          "What needs my reply today?",
-          "Find the message where someone sent me an address.",
-          "Help me reply to my most recent unread chat."
+          "Who is waiting for my reply on WhatsApp, and why?",
+          "Draft replies to the chats that need me today.",
+          "Every Monday at 9am, remind me to send the weekly update."
         ],
-        "brandColor": "#2D6A4F",
-        "composerIcon": "./assets/icon.png",
+        "brandColor": "#F8312F",
+        "composerIcon": "./assets/logo.png",
         "logo": "./assets/logo.png"
       }
     }

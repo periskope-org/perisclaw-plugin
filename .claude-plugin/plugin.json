@@ -1,7 +1,7 @@
 {
   "name": "perisclaw",
   "displayName": "Perisclaw",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Catch up on WhatsApp, and review and send replies from Claude through Perisclaw.",
   "author": {
     "name": "Perisclaw",
@@ -11,7 +11,7 @@
   "repository": "https://github.com/periskope-org/perisclaw-plugin",
   "license": "MIT",
   "keywords": ["whatsapp", "messaging", "contacts", "productivity"],
-  "icon": "./assets/icon.png",
+  "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.perisclaw.com/use-with-claude-and-other-ai/mcp-server",
   "supportUrl": "https://what.sapp.link/perisclaw",
   "privacyPolicyUrl": "https://perisclaw.com/legal/privacy-policy",
